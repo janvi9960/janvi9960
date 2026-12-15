@@ -1,4 +1,4 @@
-# Hi there, I'm Janvi Patle! 👋
+# 👋 Hi, I'm Janvi Patle!
 
 ### Aspiring Data Analyst | Python | SQL | Power BI | Machine Learning
 
@@ -6,43 +6,51 @@
 
 I am an aspiring Data Analyst passionate about exploring data, building interactive dashboards, and transforming raw data into meaningful insights.
 
-I enjoy working on real-world projects involving data analysis, visualization, and machine learning.
+I enjoy working on real-world projects involving data analysis, data visualization, and machine learning. I continuously work on improving my technical skills through practical projects and hands-on learning.
 
 ---
 
 ## 💻 Technical Skills
 
-- **Programming:** Python, C, C++
+- **Programming Languages:** Python, C, C++
 - **Database:** SQL, MySQL
 - **Data Visualization:** Power BI, Matplotlib, Seaborn
 - **Data Analysis:** Advanced Excel, Pandas, NumPy
 - **Machine Learning:** Regression, Classification, Recommendation Systems
-- **Core Concepts:** DSA, OOP, Data Cleaning, EDA
+- **Core Concepts:** Data Structures, OOP, Data Cleaning, Exploratory Data Analysis (EDA)
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 1. Tourism Experience Analytics
-- An end-to-end tourism analytics project.
-- Developed interactive Power BI dashboards.
+**Internship Organization: Labmentix**
+
+- Developed an end-to-end tourism analytics project.
+- Created interactive Power BI dashboards.
 - Implemented machine learning models for tourist rating and visit mode prediction.
 - Built popularity-based and content-based recommendation systems.
-- Created an interactive Streamlit application.
+- Developed an interactive Streamlit application.
 
 **Technologies:** Python, Pandas, Scikit-learn, Power BI, Streamlit
 
-### 2. IPL Data Analysis – Labmentix
-- Analyzed IPL data to identify cricket trends and patterns.
+### 2. IPL Data Analysis
+**Internship Organization: Labmentix**
+
+- Analyzed IPL cricket data to identify trends and patterns.
 - Developed interactive Power BI dashboards.
-- Created visual reports to present key insights.
+- Explored match and player performance through data visualizations.
+- Presented key findings using analytical reports.
 
 **Technologies:** Power BI, Excel, Data Visualization
 
-### 3. Nifty100 Data Analytics – Bluestock Fintech
-- Analyzed Nifty100 stocks and financial performance.
+### 3. Nifty100 Data Analytics
+**Internship Organization: Bluestock Fintech**
+
+- Analyzed Nifty100 companies and financial performance.
 - Developed interactive dashboards and analytical visualizations.
 - Explored financial trends and company performance.
+- Used data analysis techniques to generate meaningful insights.
 
 **Technologies:** Python, SQL, Power BI, Advanced Excel
 
@@ -57,13 +65,31 @@ I enjoy working on real-world projects involving data analysis, visualization, a
 
 ---
 
-## 🌐 Connect With Me
+## 🎯 Career Interests
 
-- **LinkedIn:** https://www.linkedin.com/in/janvi-patle-625a752b2
-- **GitHub:** https://github.com/janvi9960
+- Data Analytics
+- Business Intelligence
+- Data Visualization
+- SQL Development
+- Machine Learning
 
 ---
 
-⭐ Thank you for visiting my profile!
+## 🌐 Connect With Me
 
-*Always learning, exploring, and building with data.*
+- **LinkedIn:** [Janvi Patle](https://www.linkedin.com/in/janvi-patle-625a752b2)
+- **GitHub:** [janvi9960](https://github.com/janvi9960)
+
+---
+
+## 💡 My Goal
+
+To continuously learn, develop analytical skills, and build data-driven solutions that transform information into meaningful insights.
+
+---
+
+⭐ Thanks for visiting my profile!
+
+*Learning every day. Building with data. Growing with technology.*
+
+
